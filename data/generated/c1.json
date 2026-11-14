@@ -1,0 +1,302 @@
+{
+  "persona": {
+    "id": "c1",
+    "name": "Noah Tremblay",
+    "segment": "retail",
+    "advisor_id": "sam",
+    "headline": "University student, graduating 2026",
+    "background": "22-year-old business student at Lakeshore University in Toronto. Works part-time at a campus cafe. Careful with money, wants to build credit. Graduates in spring 2026 and starts job hunting.",
+    "start": "2024-12-05",
+    "meetings": 24,
+    "facts": [
+      {
+        "recorded": "2024-12-05",
+        "attribute": "employment_status",
+        "value": "student",
+        "valid_from": "2022-09-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "employer",
+        "value": "Lakeshore University (student), part-time at campus cafe",
+        "valid_from": "2022-09-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "annual_income",
+        "value": 14000,
+        "valid_from": "2024-01-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "monthly_debt_payments",
+        "value": 0,
+        "valid_from": "2022-09-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "total_debt",
+        "value": 18000,
+        "valid_from": "2024-09-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "credit_score",
+        "value": 690,
+        "valid_from": "2024-11-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "liquid_assets",
+        "value": 4000,
+        "valid_from": "2024-11-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "net_worth",
+        "value": -14000,
+        "valid_from": "2024-11-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "risk_tolerance",
+        "value": "high",
+        "valid_from": "2024-12-05"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "investment_preferences",
+        "value": "low-fee index funds only",
+        "valid_from": "2024-12-05"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "goal",
+        "value": "build credit and cover final-year tuition",
+        "valid_from": "2024-12-05"
+      },
+      {
+        "recorded": "2025-06-05",
+        "attribute": "credit_score",
+        "value": 705,
+        "valid_from": "2025-06-01"
+      },
+      {
+        "recorded": "2025-06-05",
+        "attribute": "total_debt",
+        "value": 22000,
+        "valid_from": "2025-05-01"
+      },
+      {
+        "recorded": "2025-12-05",
+        "attribute": "annual_income",
+        "value": 16000,
+        "valid_from": "2025-01-01"
+      },
+      {
+        "recorded": "2025-12-05",
+        "attribute": "credit_score",
+        "value": 712,
+        "valid_from": "2025-12-01"
+      },
+      {
+        "recorded": "2026-05-05",
+        "attribute": "employment_status",
+        "value": "unemployed",
+        "valid_from": "2026-04-30"
+      },
+      {
+        "recorded": "2026-05-05",
+        "attribute": "employer",
+        "value": "none (graduated, job hunting)",
+        "valid_from": "2026-04-30"
+      },
+      {
+        "recorded": "2026-06-05",
+        "attribute": "monthly_debt_payments",
+        "value": 250,
+        "valid_from": "2026-06-01"
+      },
+      {
+        "recorded": "2026-09-05",
+        "attribute": "employment_status",
+        "value": "employed",
+        "valid_from": "2026-08-25"
+      },
+      {
+        "recorded": "2026-09-05",
+        "attribute": "employer",
+        "value": "Northlake Analytics (junior data analyst)",
+        "valid_from": "2026-08-25"
+      },
+      {
+        "recorded": "2026-09-05",
+        "attribute": "annual_income",
+        "value": 68000,
+        "valid_from": "2026-08-25"
+      },
+      {
+        "recorded": "2026-09-05",
+        "attribute": "goal",
+        "value": "open a line of credit as an emergency buffer and move out",
+        "valid_from": "2026-09-05"
+      },
+      {
+        "recorded": "2026-10-05",
+        "attribute": "credit_score",
+        "value": 724,
+        "valid_from": "2026-10-01"
+      },
+      {
+        "recorded": "2026-10-05",
+        "attribute": "liquid_assets",
+        "value": 6500,
+        "valid_from": "2026-10-01"
+      }
+    ],
+    "events": [
+      {
+        "month": "2025-02",
+        "text": "Asked about a student credit card; decided to wait."
+      },
+      {
+        "month": "2025-09",
+        "text": "Started final year; worried about tuition increase."
+      },
+      {
+        "month": "2026-03",
+        "text": "Applying to analyst roles; nervous about the job market."
+      },
+      {
+        "month": "2026-07",
+        "text": "Two final-round interviews; living with parents to save."
+      },
+      {
+        "month": "2026-11",
+        "text": "Settling into the new job; wants to talk about a line of credit next meeting."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "date": "2024-12-05",
+      "title": "Onboarding meeting",
+      "text": "Met with Noah Tremblay at our downtown branch on December 5, 2024. Noah is a focused twenty-two-year-old business student at Lakeshore University who has been a student and worked part-time at the campus cafe since September 1, 2022. He wears a well-worn tweed blazer and mentioned he spent the morning studying microeconomics. His annual income sits at $14,000, which he has maintained since January 1, 2024. He carries a total debt of $18,000 accrued since September 1, 2024, though his monthly debt payments remain at $0. His liquid assets are $4,000, resulting in a net worth of -$14,000 as of November 1, 2024, alongside a credit score of 690. Noah has a high risk tolerance and prefers low-fee index funds only. His primary goal is to build credit and cover final-year tuition before graduating in spring 2026."
+    },
+    {
+      "date": "2025-01-05",
+      "title": "Monthly check-in Jan 2025",
+      "text": "Met with Noah Tremblay for our routine January 2025 check-in at the Maple Harbour Bank Toronto branch. Noah is managing his business studies at Lakeshore University and his part-time campus cafe job exceptionally well. He brought in his favourite travel mug for our chat, mentioning he is gearing up for his final stretch of classes before graduating in spring 2026. We reviewed his current accounts to ensure he stays on track with building his credit history ahead of his upcoming job hunting. Everything is running smoothly with no adjustments needed today. I wished him luck with the new semester and we scheduled our next monthly sync for early February."
+    },
+    {
+      "date": "2025-02-05",
+      "title": "Monthly check-in Feb 2025",
+      "text": "Met with Noah Tremblay for our routine monthly check-in on February 5, 2025. Noah is busy wrapping up studies as a 22-year-old business student at Lakeshore University in Toronto, while continuing to work part-time at the campus cafe. We chatted briefly about his upcoming finals and how the Toronto winter weather has been treating him lately. He remains very careful with money and is actively planning ahead for graduation in spring 2026, after which he will start job hunting. Noah did ask about applying for a student credit card to help build his credit history, but after reviewing his budget, he sensibly decided to wait a little longer. Overall, he is on a steady track and we will touch base again next month."
+    },
+    {
+      "date": "2025-03-05",
+      "title": "Monthly check-in Mar 2025",
+      "text": "Met with Noah Tremblay on March 5, 2025, for our routine monthly check-in. Noah is managing his part-time cafe work and studies at Lakeshore University well, and he brought along a fresh batch of blueberry scones that his roommates baked. We reviewed his credit-building strategy as he prepares for graduation in spring 2026 and subsequent job hunting. His payment habits remain disciplined, and he is staying well within his budget limits. I reminded him to keep monitoring his credit score through our online portal. No account changes or new products were needed today. We scheduled our next quick catch-in for early April."
+    },
+    {
+      "date": "2025-04-05",
+      "title": "Monthly check-in Apr 2025",
+      "text": "Met with Noah Tremblay for our monthly check-in at Maple Harbour Bank. Noah mentioned he is drinking way too much campus espresso lately, which is fair given his busy schedule. As a twenty-two-year-old business student at Lakeshore University in Toronto, he continues working part-time at the campus cafe while keeping a careful eye on his finances. He remains focused on building strong credit ahead of his spring 2026 graduation and upcoming job hunt. We reviewed his current account habits, and everything looks solid with no adjustments needed today. I reminded him to keep tracking his small purchases as midterms approach. Overall, he is making steady progress toward his goals and feels confident about his current trajectory."
+    },
+    {
+      "date": "2025-05-05",
+      "title": "Monthly check-in May 2025",
+      "text": "Met with Noah Tremblay on May 5, 2025, for our routine monthly check-in. The twenty-two-year-old Lakeshore University business student is still managing his money carefully while working part-time at the campus cafe. We talked about his continued efforts to build solid credit ahead of his spring 2026 graduation and upcoming job hunt. He brought along a surprisingly good cold brew he made himself, which made for a relaxed chat. No adjustments to his accounts were needed today, as he remains on track with his current savings routine. We will touch base again next month to review his progress as the summer term ramps up."
+    },
+    {
+      "date": "2025-06-05",
+      "title": "Monthly check-in Jun 2025",
+      "text": "Met with Noah Tremblay for our June check-in at Maple Harbour Bank. Noah is wearing his usual well-worn campus hoodie and mentioned he just finished a heavy week of summer exams at Lakeshore University. We reviewed his credit profile and I was pleased to share that his credit score reached 705 as of June first, which is fantastic for a twenty-two-year-old building his history. We also looked at his student loan tracking, noting his total debt remains steady at twenty-two thousand dollars since May first. He is staying very disciplined with his cafe wages while finishing his business degree. We chatted briefly about his upcoming job hunt after graduation next spring, and I encouraged him to keep up his solid budgeting habits."
+    },
+    {
+      "date": "2025-07-05",
+      "title": "Monthly check-in Jul 2025",
+      "text": "Met with Noah Tremblay for our routine monthly check-in on July 5, 2025. Noah is busy wrapping up summer classes at Lakeshore University and mentioned he is trying out a new cold brew recipe at his campus cafe job. As a twenty-two-year-old business student focused on building strong credit before graduating in the spring of 2026, he remains very disciplined with his budget. We reviewed his current account standing, and everything looks solid as he prepares to transition into full-time job hunting next year. I reminded him to keep utilizing his credit card for small, predictable expenses and paying the balance off in full each month. We scheduled our next quick touchpoint for early August to keep his momentum going."
+    },
+    {
+      "date": "2025-08-05",
+      "title": "Monthly check-in Aug 2025",
+      "text": "Met with Noah Tremblay on August 5, 2025, for our routine monthly check-in. Noah is managing his finances well as a twenty-two-year-old business student at Lakeshore University in Toronto, balancing his part-time cafe job with his studies. He remains focused on building his credit responsibly and is preparing for his graduation in spring 2026, after which he plans to start job hunting. He mentioned he recently adopted a rescue cat and is looking forward to the cooler autumn weather. Overall, he is on track with his savings and budget goals. No new financial accounts or products were added today, and no specific events occurred since our last discussion."
+    },
+    {
+      "date": "2025-09-05",
+      "title": "Monthly check-in Sep 2025",
+      "text": "Had a productive monthly check-in with Noah Tremblay on September 5, 2025. Noah just started his final year at Lakeshore University in Toronto, where he also works part-time at a campus cafe. He mentioned he is feeling a bit worried about a recent tuition increase as he pushes through his business studies ahead of his spring 2026 graduation and upcoming job hunting. Noah remains very careful with his money and is still focused on building his credit responsibly. We reviewed his Maple Harbour Bank student account and discussed budgeting strategies for the semester. He also brought in a fresh batch of roasted coffee beans from the cafe for me, which was a very sweet gesture. We set our next catch-up for early October."
+    },
+    {
+      "date": "2025-10-05",
+      "title": "Monthly check-in Oct 2025",
+      "text": "Met with Noah Tremblay on October 5, 2025, for our monthly check-in. Noah is managing his finances well as a twenty-two-year-old business student at Lakeshore University in Toronto, balancing his studies with a part-time job at the campus cafe. Since we had no new financial updates or transactions to review today, our conversation focused mainly on his upcoming transition. We discussed his plans to graduate in spring 2026 and begin job hunting afterward, ensuring he stays on track to build a solid credit history before entering the workforce. Before leaving, he mentioned he was trying out a new espresso roast at the cafe, and I shared my recent weekend apple-picking adventures with my family."
+    },
+    {
+      "date": "2025-11-05",
+      "title": "Monthly check-in Nov 2025",
+      "text": "Met with Noah Tremblay on November 5, 2025, for our routine monthly check-in. Noah is managing his finances well as a twenty-two-year-old business student at Lakeshore University in Toronto, keeping up with his part-time work at the campus cafe while staying careful with his money and focused on building credit. He is still on track to graduate in the spring of 2026, after which he plans to start job hunting. We talked briefly about his favorite campus coffee spot and how his autumn semester is going before wrapping up our quick chat. No changes were needed to his current accounts today, and we will catch up again next month."
+    },
+    {
+      "date": "2025-12-05",
+      "title": "Monthly check-in Dec 2025",
+      "text": "Met with Noah Tremblay on December 5, 2025, for our monthly check-in. Noah is keeping busy with his studies at Lakeshore University in Toronto, and I always enjoy hearing about his latest business projects over a quick coffee before our appointment. Since January 1, 2025, his annual income has held steady at $16,000 from his part-time campus cafe work. We reviewed his credit bureau report from December 1, 2025, and were pleased to see his credit score sits at a solid 712. He is maintaining his careful spending habits as he prepares for his final stretch before graduating in the spring of 2026, after which he plans to begin serious job hunting. No major portfolio changes were needed today."
+    },
+    {
+      "date": "2026-01-05",
+      "title": "Monthly check-in Jan 2026",
+      "text": "I met with Noah Tremblay for our monthly check-in on January 5, 2026. Noah is currently twenty-two years old and keeping busy as a business student at Lakeshore University here in Toronto, while also working part-time at a campus cafe. He remains very careful with his money and continues focusing on building his credit responsibly as he prepares to graduate in the spring of 2026 and start job hunting. Since he had a cold, we started with a quick chat about hot lemon tea before reviewing his accounts. Everything is running smoothly with no new financial updates to report this month, so we simply confirmed his ongoing budget and agreed to touch base again soon."
+    },
+    {
+      "date": "2026-02-05",
+      "title": "Monthly check-in Feb 2026",
+      "text": "Met with Noah Tremblay for our routine monthly check-in on February 5, 2026. Noah is currently twenty-two and managing his final semester as a business student at Lakeshore University in Toronto, alongside his part-time work at the campus cafe. We grabbed a quick peppermint tea before sitting down at my desk. He remains very careful with his money and is focused on keeping his credit strong as he prepares to graduate in spring 2026 and begin job hunting. We reviewed his current account status, which looks solid, and confirmed he needs no adjustments to his banking routine right now. I wished him the best of luck with his upcoming final exams and his job search."
+    },
+    {
+      "date": "2026-03-05",
+      "title": "Monthly check-in Mar 2026",
+      "text": "Met with Noah Tremblay on March 5, 2026, for our routine monthly check-in. The twenty-two-year-old Lakeshore University business student is currently deep into applying to analyst roles across Toronto and admitted he is feeling quite nervous about the job market. Noah works part-time at a campus cafe and continues to be very careful with his money while successfully building his credit ahead of his spring 2026 graduation. We talked through some interview strategies and reviewed his budget to ensure his savings buffer remains steady during this transition. He mentioned he recently adopted a rescue cat named Maple, which has been a great stress reliever. We set our next catch-up for early April to review any new job prospects."
+    },
+    {
+      "date": "2026-04-05",
+      "title": "Monthly check-in Apr 2026",
+      "text": "Met with Noah Tremblay on April 5, 2026, for our monthly check-in. Noah is finishing his final semester as a business student at Lakeshore University in Toronto and is fully focused on upcoming graduation in spring 2026 and starting his job hunt. We reviewed his part-time earnings from the campus cafe and his consistent progress with building credit through his starter card. He mentioned he is still enjoying playing intramural soccer on weekends to decompress from exams. Everything is running smoothly with his accounts, and we agreed to connect again next month once his post-graduation job search is officially underway."
+    },
+    {
+      "date": "2026-05-05",
+      "title": "Monthly check-in May 2026",
+      "text": "Met with Noah Tremblay for our May monthly check-in at Maple Harbour Bank. Noah mentioned he has been enjoying some well-deserved downtime since finishing up his business degree at Lakeshore University. He brought in his favorite iced matcha latte from the campus cafe, which gave us a cheerful start to the morning. Since his campus cafe job ended on April 30, 2026, his current employment status is officially unemployed with no employer as he focuses entirely on job hunting this spring. We discussed keeping his credit-building strategy on track during this transition period. Noah remains careful with his spending and is feeling optimistic about his upcoming career search."
+    },
+    {
+      "date": "2026-06-05",
+      "title": "Monthly check-in Jun 2026",
+      "text": "Met with Noah Tremblay for our monthly Maple Harbour Bank check-in on June 5, 2026. Noah is finishing up at Lakeshore University and adjusting to his post-graduation routine in Toronto. He arrived with a fresh iced coffee from his old campus spot and mentioned he is gearing up for intensive job hunting this month. We reviewed his finances now that his monthly debt payments are 250, a true commitment since June 1, 2026. He is keeping a close eye on his spending to protect the credit history he has worked hard to build since starting at the cafe. Everything is tracking well toward his employment goals for the summer, and we set a follow-up for next month."
+    },
+    {
+      "date": "2026-07-05",
+      "title": "Monthly check-in Jul 2026",
+      "text": "Met with Noah Tremblay on July 5, 2026, for our monthly check-in. The twenty-two-year-old business student is currently living with his parents to save on expenses while job hunting following his graduation in spring 2026. Noah proudly mentioned he recently landed two final-round interviews for entry-level marketing roles, which he hopes will pan out soon. We reviewed his part-time earnings from the campus cafe and his modest credit card payments. He is still keeping a close eye on his spending to maintain a solid credit history. I advised him to keep a few novels in his backpack for the upcoming waiting game. Overall, his financial habits remain exceptionally disciplined for someone just starting out."
+    },
+    {
+      "date": "2026-08-05",
+      "title": "Monthly check-in Aug 2026",
+      "text": "I met with Noah Tremblay today for our regular monthly check-in. It is hard to believe he has already graduated from Lakeshore University as of this past spring. Noah remains focused and disciplined with his finances, which is impressive for someone just starting his job search. We spent time reviewing his current account activity, and he is clearly prioritizing building his credit score as he transitions into the workforce. He mentioned that he finally managed to find a decent espresso machine for his apartment, which he is quite excited about. We agreed to keep his current savings strategy in place while he navigates the Toronto job market. I look forward to seeing him land his first full-time role soon. I\u2019ll check in again with him next month."
+    },
+    {
+      "date": "2026-09-05",
+      "title": "Monthly check-in Sep 2026",
+      "text": "Met with Noah Tremblay on September 5, 2026, for our monthly check-in. Noah is settling into life after Lakeshore University and is drinking way too much espresso these days. He is officially employed as a junior data analyst at Northlake Analytics, starting August 25, 2026, with an annual income of 68000. He brought up a new goal today: to open a line of credit as an emergency buffer and move out. We discussed his credit-building progress and mapped out a budgeting strategy to support his upcoming apartment search. I advised him to keep monitoring his spending as his routine shifts. Everything looks solid for this stage of his career, and we will touch base again next month."
+    },
+    {
+      "date": "2026-10-05",
+      "title": "Monthly check-in Oct 2026",
+      "text": "I met with Noah Tremblay today to review his progress since graduation this past spring. Noah remains very disciplined with his finances while he navigates the current job market. It is encouraging to see his credit score sitting at 724, a status he has maintained since October 1, 2026. He also continues to manage his cash flow effectively, holding liquid assets of 6500 as of the same date. We discussed his ongoing search for a full-time position in the business sector, and he remains optimistic about his prospects. We grabbed a quick coffee from the lobby cafe before he headed off to an interview; he mentioned he is still perfecting his espresso art from his previous part-time job. I look forward to our next check-in at Maple Harbour Bank."
+    },
+    {
+      "date": "2026-11-05",
+      "title": "Monthly check-in Nov 2026",
+      "text": "Met with Noah Tremblay for our monthly check-in on November 5, 2026. The twenty-two-year-old Lakeshore University business graduate is settling into his new job nicely since finishing school last spring. He brought in some lovely locally roasted coffee beans for me, which was a very sweet surprise. We reviewed his day-to-day budgeting and credit-building progress, noting he remains very disciplined with his finances. He mentioned he wants to talk about setting up a line of credit during our next meeting. I advised him to keep monitoring his spending as he adjusts to his post-university routine, and we scheduled our upcoming follow-up for next month."
+    }
+  ]
+}

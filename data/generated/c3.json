@@ -1,0 +1,272 @@
+{
+  "persona": {
+    "id": "c3",
+    "name": "Kofi Mensah",
+    "segment": "business",
+    "advisor_id": "lee",
+    "headline": "Owner, Mensah Robotics Inc. (warehouse automation)",
+    "background": "39-year-old founder of Mensah Robotics Inc., a fictional Mississauga company building warehouse automation robots. Founded March 2021. Ambitious, wants to expand to a second warehouse.",
+    "start": "2024-12-05",
+    "meetings": 24,
+    "facts": [
+      {
+        "recorded": "2024-12-05",
+        "attribute": "employment_status",
+        "value": "business_owner",
+        "valid_from": "2021-03-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "employer",
+        "value": "Mensah Robotics Inc. (founder and CEO)",
+        "valid_from": "2021-03-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "business_founded",
+        "value": "2021-03-01",
+        "valid_from": "2021-03-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "business_annual_revenue",
+        "value": 1200000,
+        "valid_from": "2024-01-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "annual_income",
+        "value": 180000,
+        "valid_from": "2024-01-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "monthly_debt_payments",
+        "value": 3200,
+        "valid_from": "2023-01-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "credit_score",
+        "value": 735,
+        "valid_from": "2024-11-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "liquid_assets",
+        "value": 210000,
+        "valid_from": "2024-11-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "net_worth",
+        "value": 1400000,
+        "valid_from": "2024-11-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "risk_tolerance",
+        "value": "high",
+        "valid_from": "2024-12-05"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "investment_preferences",
+        "value": "reinvest profits in the business first",
+        "valid_from": "2024-12-05"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "goal",
+        "value": "open a second warehouse in 2026",
+        "valid_from": "2024-12-05"
+      },
+      {
+        "recorded": "2025-10-05",
+        "attribute": "business_annual_revenue",
+        "value": 2400000,
+        "valid_from": "2025-01-01"
+      },
+      {
+        "recorded": "2026-03-05",
+        "attribute": "credit_score",
+        "value": 742,
+        "valid_from": "2026-03-01"
+      },
+      {
+        "recorded": "2026-06-05",
+        "attribute": "business_annual_revenue",
+        "value": 1100000,
+        "valid_from": "2026-05-20"
+      },
+      {
+        "recorded": "2026-06-05",
+        "attribute": "monthly_debt_payments",
+        "value": 5400,
+        "valid_from": "2026-05-15"
+      },
+      {
+        "recorded": "2026-09-05",
+        "attribute": "credit_score",
+        "value": 738,
+        "valid_from": "2026-09-01"
+      },
+      {
+        "recorded": "2026-09-05",
+        "attribute": "liquid_assets",
+        "value": 150000,
+        "valid_from": "2026-09-01"
+      },
+      {
+        "recorded": "2026-09-05",
+        "attribute": "goal",
+        "value": "replace the lost customer before expanding",
+        "valid_from": "2026-09-05"
+      }
+    ],
+    "events": [
+      {
+        "month": "2025-04",
+        "text": "Signed a large logistics customer, Harbourline Freight (fictional), for 3 years."
+      },
+      {
+        "month": "2025-10",
+        "text": "Record year; talking about a second warehouse."
+      },
+      {
+        "month": "2026-05",
+        "text": "Equipment loan for a new robot line."
+      },
+      {
+        "month": "2026-06",
+        "text": "Lost Harbourline Freight, his largest customer, to a competitor; revenue roughly halved."
+      },
+      {
+        "month": "2026-09",
+        "text": "Pitching two new customers; expansion on hold."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "date": "2024-12-05",
+      "title": "Onboarding meeting",
+      "text": "On December 5, 2024, I met with Kofi Mensah for his onboarding at Maple Harbour Bank. Kofi, 39, is the founder and CEO of Mensah Robotics Inc., having established the Mississauga-based business on March 1, 2021. He brings in an annual income of $180,000, while his business generates an annual revenue of $1,200,000. During our chat over black coffee, he mentioned his rescue dog. His current monthly debt payments sit at $3,200, and his credit score is a solid 735. Kofi holds $210,000 in liquid assets and boasts a net worth of $1,400,000. He displays a high risk tolerance and prefers to reinvest profits in the business first. His primary goal is to open a second warehouse in 2026."
+    },
+    {
+      "date": "2025-01-05",
+      "title": "Monthly check-in Jan 2025",
+      "text": "Met with Kofi Mensah on January 5, 2025, for our routine monthly check-in. The thirty-nine-year-old founder of Mensah Robotics Inc. was in high spirits, wearing a sharp grey blazer and eagerly discussing his ambitious plans to expand his Mississauga warehouse automation business into a second facility. We didn't need to review any specific account figures today since operations are steady, but we did touch on general cash flow forecasting to prepare for the upcoming spring leasing discussions. Kofi also mentioned his daughter just started figure skating lessons, which brought a nice personal touch to our chat. I agreed to send over some commercial expansion resources by Friday and we set our next review for early February."
+    },
+    {
+      "date": "2025-02-05",
+      "title": "Monthly check-in Feb 2025",
+      "text": "Met with Kofi Mensah on February 5, 2025, for our routine monthly check-in. The 39-year-old founder of Mensah Robotics Inc. remains very ambitious and is currently planning to expand his Mississauga-based warehouse automation robotics company to a second warehouse. Since March 2021, his business has grown steadily, and we discussed how Maple Harbour Bank can best support this upcoming operational scaling. Kofi brought in some fantastic local artisan coffee from a new cafe near his office, which was a nice treat on a snowy morning. We scheduled our next review for early March to look over preliminary expansion budgets and credit options."
+    },
+    {
+      "date": "2025-03-05",
+      "title": "Monthly check-in Mar 2025",
+      "text": "I met with Kofi Mensah on March 5, 2025, for our monthly check-in at Maple Harbour Bank. Kofi remains fully focused on scaling Mensah Robotics Inc. as he prepares to expand operations into a second warehouse in Mississauga. Business has kept him extremely busy, though he mentioned his knee is finally healing after a weekend pickup basketball injury. We reviewed his current business accounts and credit lines without making any adjustments today, as his cash flow supports his current growth trajectory. Kofi was wearing his usual bright red sneakers and seemed in great spirits despite the heavy workload. We scheduled our next catch-up for early next month to review his expansion financing needs."
+    },
+    {
+      "date": "2025-04-05",
+      "title": "Monthly check-in Apr 2025",
+      "text": "Met with Kofi Mensah on April 5, 2025, for our monthly check-in at Maple Harbour Bank. Kofi is thrilled about signing a massive three-year contract with Harbourline Freight for his Mississauga warehouse automation business, Mensah Robotics Inc. This major win puts him in a great position to pursue his goal of expanding into a second warehouse soon. We briefly chatted about his recent weekend trip to Blue Mountain to squeeze in some spring skiing before the snow melted. I congratulated him on the new client and advised him to schedule a formal review of his cash flow projections before finalizing any new commercial real estate commitments. Everything at the company is running smoothly, and we agreed to connect again next month."
+    },
+    {
+      "date": "2025-05-05",
+      "title": "Monthly check-in May 2025",
+      "text": "Met with Kofi Mensah on May 5, 2025, for our routine monthly check-in. The thirty-nine-year-old founder of Mensah Robotics Inc. was in high spirits, wearing his usual Maple Leafs cap. We reviewed the current positioning of his Mississauga-based warehouse automation firm, which has grown steadily since its March 2021 founding. Kofi remains very ambitious and is actively scouting a second warehouse location to keep up with surging demand. His cash flow management is solid, so no adjustments to his financing or accounts were required at this time. We discussed local real estate trends over a quick coffee before wrapping up. I promised to review some commercial mortgage options for him by our next catch-up."
+    },
+    {
+      "date": "2025-06-05",
+      "title": "Monthly check-in Jun 2025",
+      "text": "Met with Kofi Mensah on June 5, 2025, for our monthly check-in regarding Mensah Robotics Inc. Kofi was in high spirits, still sporting his usual bright orange sneakers, and mentioned his rescue beagle just earned another obedience ribbon. We reviewed the current business accounts for his Mississauga-based warehouse automation enterprise. Since the company was founded in March 2021, Kofi has kept operations remarkably steady. He remains deeply ambitious and is actively weighing plans to expand into a second warehouse soon, so we discussed potential financing structures for that future milestone. No immediate capital adjustments were needed today, but we agreed to touch base next month as his expansion timeline crystallizes."
+    },
+    {
+      "date": "2025-07-05",
+      "title": "Monthly check-in Jul 2025",
+      "text": "Met with Kofi Mensah on July 5, 2025, for our routine monthly check-in. Kofi remains energetic and focused on expanding Mensah Robotics Inc. to a second warehouse here in Mississauga. Since March 2021, his warehouse automation startup has grown impressively, and we discussed how Maple Harbour Bank can best support his upcoming logistics scaling. Kofi mentioned he finally got his golden retriever puppy housebroken, which brought a nice laugh to the meeting. We reviewed his current cash flow projections to ensure operations remain steady during the transition, and no immediate financing adjustments are required right now. I will touch base with him again next month to track his site-selection progress."
+    },
+    {
+      "date": "2025-08-05",
+      "title": "Monthly check-in Aug 2025",
+      "text": "Met with Kofi Mensah on August 5, 2025, for our monthly check-in regarding Mensah Robotics Inc. Kofi was sipping a dark roast coffee and talking excitedly about his rescue golden retriever's latest antics before we settled into business. As the founder of the Mississauga-based warehouse automation firm established in March 2021, he remains very ambitious and is currently evaluating plans to expand into a second warehouse. Since this was a routine monthly review, we did not adjust any account parameters or introduce new financial products today. I offered a few operational insights from other local business owners navigating similar real estate expansions, which he appreciated. We scheduled our next conversation for early September to monitor his leasing progress."
+    },
+    {
+      "date": "2025-09-05",
+      "title": "Monthly check-in Sep 2025",
+      "text": "Met with Kofi Mensah on September 5, 2025, for our monthly check-in at Maple Harbour Bank. Kofi is the thirty-nine-year-old founder of Mensah Robotics Inc., his Mississauga company building warehouse automation robots since March 2021. He remains very ambitious and is currently focused on plans to expand into a second warehouse. We reviewed his upcoming cash flow projections and discussed potential commercial lending options to support the physical growth of his business. Kofi mentioned that he recently started playing recreational pickleball on Tuesday nights to stay active, and we briefly shared our mutual frustration with the persistent construction on Hurontario Street before wrapping up our productive session."
+    },
+    {
+      "date": "2025-10-05",
+      "title": "Monthly check-in Oct 2025",
+      "text": "Met with Kofi Mensah on October 5, 2025, for our monthly check-in at Maple Harbour Bank. Kofi brought his favorite hazelnut coffee, and we jumped right into celebrating what is shaping up to be a record year for Mensah Robotics Inc. Since January 1, 2025, the business annual revenue has reached $2,400,000, driven by strong demand for his Mississauga warehouse automation robots. We spent most of the session talking about a second warehouse to support his next phase of growth. I advised him to keep receipts organized as we review expansion financing options next month."
+    },
+    {
+      "date": "2025-11-05",
+      "title": "Monthly check-in Nov 2025",
+      "text": "Met with Kofi Mensah on November 5, 2025, for our monthly check-in at Maple Harbour Bank. Kofi remains focused and ambitious as the 39-year-old founder of Mensah Robotics Inc., his Mississauga-based warehouse automation company founded in March 2021. We spent most of our time discussing his upcoming plans to expand the business into a second warehouse. He brought his usual vibrant energy and mentioned he recently took up indoor rock climbing to unwind after long weeks on the shop floor. I provided routine guidance on cash flow management for the upcoming logistics phase and set our next review for early December to monitor his expansion timelines."
+    },
+    {
+      "date": "2025-12-05",
+      "title": "Monthly check-in Dec 2025",
+      "text": "Had a productive monthly check-in with Kofi Mensah on December 5, 2025. The thirty-nine-year-old founder of Mensah Robotics Inc., our Mississauga-based warehouse automation client established in March 2021, remains as ambitious as ever. He brought in some fresh-roasted Ethiopian coffee beans for me, which was a very kind touch. We discussed his upcoming expansion plans for a second warehouse and reviewed his current cash flow management strategies. Everything looks solid and is tracking nicely against our year-end targets. We agreed to reconnect in the new year to finalize his credit line adjustments once the fiscal numbers are fully audited."
+    },
+    {
+      "date": "2026-01-05",
+      "title": "Monthly check-in Jan 2026",
+      "text": "Met with Kofi Mensah on January 5, 2026, for our monthly check-in. Kofi, founder of Mississauga-based Mensah Robotics Inc. which has been building warehouse automation robots since March 2021, remains as ambitious as ever. At 39, his primary focus is expanding the business into a second warehouse. We discussed his operational readiness and cash flow projections to support this upcoming growth phase. No new financial figures were introduced today, as this was a routine progress review. Kofi mentioned his knee is finally healing well after a recent skiing mishap, and he proudly showed me photos of his toddler\u2019s latest Lego creations before we wrapped up our productive session."
+    },
+    {
+      "date": "2026-02-05",
+      "title": "Monthly check-in Feb 2026",
+      "text": "Met with Kofi Mensah on February 5, 2026, for our monthly check-in at Maple Harbour Bank. Kofi remains focused on growing Mensah Robotics Inc., his Mississauga-based warehouse automation company founded in March 2021, and is actively planning to expand into a second warehouse soon. As an ambitious founder, he appreciates our steady support as his business scales. Before our meeting started, we chatted briefly about the recent winter storm and how our respective snowblowers were holding up. We reviewed his current accounts and agreed to touch base again next month to discuss financing options for the upcoming real estate expansion."
+    },
+    {
+      "date": "2026-03-05",
+      "title": "Monthly check-in Mar 2026",
+      "text": "I met with Kofi Mensah on March 5, 2026, for our monthly check-in at Maple Harbour Bank. Kofi remains very ambitious for Mensah Robotics Inc., his Mississauga warehouse automation company founded in March 2021, and is already planning to expand into a second warehouse. We reviewed his recent credit profile, noting his credit score sits at a solid 742, a status that has held true since March 1, 2026. This strong rating will definitely help support his upcoming commercial real estate and equipment financing needs. Before diving into the logistics, we chatted briefly about his weekend rec league hockey game and the shifting spring weather. I promised to review his expansion loan options and follow up next week."
+    },
+    {
+      "date": "2026-04-05",
+      "title": "Monthly check-in Apr 2026",
+      "text": "I met with Kofi Mensah on April 5, 2026, for our monthly check-in at Maple Harbour Bank. Kofi remains busy managing Mensah Robotics Inc. out in Mississauga, keeping his robotics business steadily on track. He brought his usual iced matcha latte and mentioned he is still thinking about adding a second warehouse soon to support future expansion. Since there were no major portfolio shifts or new financial figures to review today, we kept the discussion focused on his upcoming operational goals and general cash flow health. Everything is running smoothly, and we agreed to touch base again next month to monitor his warehouse planning progress."
+    },
+    {
+      "date": "2026-05-05",
+      "title": "Monthly check-in May 2026",
+      "text": "I met with Kofi Mensah on May 5, 2026, for our routine monthly check-in. Kofi is still drinking far too much espresso, but his energy is infectious as always. We discussed the operational growth at Mensah Robotics Inc., specifically reviewing the equipment loan for a new robot line. He noted that the Mississauga facility is running at peak efficiency, and demand for their warehouse automation robots continues to climb rapidly. Kofi remains very ambitious about expanding into a second warehouse soon, so we laid out a preliminary timeline to review his commercial borrowing capacity before the autumn rush. I reminded him to forward the latest quarterly supplier invoices before our next chat. Overall, the business is well-positioned, and I enjoy watching his local enterprise scale up successfully."
+    },
+    {
+      "date": "2026-06-05",
+      "title": "Monthly check-in Jun 2026",
+      "text": "Met with Kofi Mensah on June 5, 2026, for our monthly check-in at Maple Harbour Bank. Kofi is feeling the strain after losing Harbourline Freight, his largest customer, to a competitor, which has roughly halved his revenue. Despite this major setback for Mensah Robotics Inc., his Mississauga warehouse automation business is holding steady with business annual revenue at $1,100,000, a milestone reached on May 20, 2026. His monthly debt payments sit at $5,400 as of May 15, 2026. We discussed cash flow management and strategic adjustments for his planned expansion to a second warehouse. We bonded briefly over our shared frustration with the erratic Mississauga traffic this morning before reviewing his upcoming liquidity needs."
+    },
+    {
+      "date": "2026-07-05",
+      "title": "Monthly check-in Jul 2026",
+      "text": "I met with Kofi Mensah this morning for our regular monthly check-in regarding his Mississauga-based business, Mensah Robotics Inc., which he founded back in March 2021. Kofi remains as ambitious as ever, currently setting his sights on expanding operations into a second warehouse to keep up with the strong demand for his warehouse automation robots. We discussed how Maple Harbour Bank can best support this upcoming growth phase, ensuring his cash flow remains steady throughout the transition. On a personal note, Kofi mentioned he recently took up pickleball to unwind on weekends, and we also briefly chatted about our shared frustration with the summer humidity. We scheduled our next catch-up for early next month to review the preliminary expansion figures."
+    },
+    {
+      "date": "2026-08-05",
+      "title": "Monthly check-in Aug 2026",
+      "text": "Met with Kofi Mensah this August 5, 2026, for our monthly check-in at Maple Harbour Bank. Kofi remains focused and ambitious for Mensah Robotics Inc., his Mississauga-based warehouse automation firm founded back in March 2021. He is currently eyeing a second warehouse to scale operations further, noting strong demand for their systems. We discussed potential credit lines to support this upcoming real estate expansion, and I suggested he bring his updated inventory forecasts to our next session. He mentioned his teenage daughter just started competitive sailing, which kept him busy this past weekend. Everything with his accounts is running smoothly, and we will reconvene next month to review the borrowing options in detail."
+    },
+    {
+      "date": "2026-09-05",
+      "title": "Monthly check-in Sep 2026",
+      "text": "Met with Kofi Mensah on September 5, 2026, for our monthly check-in. Kofi mentioned he is currently pitching two new customers to replace the lost account before pursuing any growth. Because of this, his warehouse expansion is officially on hold. We reviewed his current financial standing at Maple Harbour Bank; as of September 1, 2026, his credit score sits at a solid 738, and his liquid assets are holding steady at $150,000. He brought in some locally roasted coffee beans for the branch team, which was a very kind touch. I advised him to keep monitoring cash flow closely while he secures those new contracts, and we scheduled our next review for early next month."
+    },
+    {
+      "date": "2026-10-05",
+      "title": "Monthly check-in Oct 2026",
+      "text": "Met with Kofi Mensah on October 5, 2026, for our routine monthly check-in. The thirty-nine-year-old founder of Mensah Robotics Inc. was in high spirits, mentioning how much he loves the local espresso roast I recommended last time. We reviewed the current state of his Mississauga-based warehouse automation business, which has been growing steadily since its launch in March 2021. Kofi remains very ambitious and is currently planning his operational expansion to a second warehouse facility. We discussed his upcoming financing needs for the new site and mapped out a preliminary timeline to review commercial lending options next month. Overall, the company's cash flow is holding up nicely and day-to-day operations are running smoothly without any immediate concerns."
+    },
+    {
+      "date": "2026-11-05",
+      "title": "Monthly check-in Nov 2026",
+      "text": "I met with Kofi Mensah at our Mississauga branch for our routine monthly check-in. The thirty-nine-year-old founder of Mensah Robotics Inc. was in good spirits, sipping his usual black coffee while we reviewed his accounts. We discussed his ongoing ambition to expand operations to a second warehouse for his warehouse automation robots, which he launched back in March 2021. Kofi mentioned he is still finalizing logistics with his engineering team before formally applying for additional commercial credit. No new financial transactions or account adjustments were made today. I advised him to keep gathering his supplier estimates, and we scheduled our next review for early next month."
+    }
+  ]
+}

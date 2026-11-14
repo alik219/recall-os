@@ -1,0 +1,300 @@
+{
+  "persona": {
+    "id": "c2",
+    "name": "Elena Marchetti",
+    "segment": "retail_hnw",
+    "advisor_id": "sam",
+    "headline": "Lawyer, high net worth, planning a cottage purchase",
+    "background": "46-year-old corporate lawyer in Toronto, partner at the fictional firm Hale Marchetti LLP since 2019. Two kids. Wants a cottage in Muskoka by 2027. Values ESG investing.",
+    "start": "2024-12-05",
+    "meetings": 24,
+    "facts": [
+      {
+        "recorded": "2024-12-05",
+        "attribute": "employment_status",
+        "value": "partner",
+        "valid_from": "2019-01-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "employer",
+        "value": "Hale Marchetti LLP",
+        "valid_from": "2019-01-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "annual_income",
+        "value": 420000,
+        "valid_from": "2024-01-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "monthly_debt_payments",
+        "value": 6500,
+        "valid_from": "2021-06-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "total_debt",
+        "value": 780000,
+        "valid_from": "2024-11-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "credit_score",
+        "value": 790,
+        "valid_from": "2024-11-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "liquid_assets",
+        "value": 650000,
+        "valid_from": "2024-11-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "net_worth",
+        "value": 3100000,
+        "valid_from": "2024-11-01"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "risk_tolerance",
+        "value": "moderate",
+        "valid_from": "2024-12-05"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "investment_preferences",
+        "value": "ESG screened, no tobacco or weapons",
+        "valid_from": "2024-12-05"
+      },
+      {
+        "recorded": "2024-12-05",
+        "attribute": "goal",
+        "value": "buy a cottage in Muskoka by 2027",
+        "valid_from": "2024-12-05"
+      },
+      {
+        "recorded": "2025-06-05",
+        "attribute": "credit_score",
+        "value": 792,
+        "valid_from": "2025-06-01"
+      },
+      {
+        "recorded": "2025-09-05",
+        "attribute": "liquid_assets",
+        "value": 720000,
+        "valid_from": "2025-09-01"
+      },
+      {
+        "recorded": "2025-09-05",
+        "attribute": "net_worth",
+        "value": 3400000,
+        "valid_from": "2025-09-01"
+      },
+      {
+        "recorded": "2025-12-05",
+        "attribute": "annual_income",
+        "value": 420000,
+        "valid_from": "2025-01-01"
+      },
+      {
+        "recorded": "2026-07-05",
+        "attribute": "employment_status",
+        "value": "self_employed",
+        "valid_from": "2026-07-01"
+      },
+      {
+        "recorded": "2026-07-05",
+        "attribute": "employer",
+        "value": "Marchetti Law Professional Corporation (own practice)",
+        "valid_from": "2026-07-01"
+      },
+      {
+        "recorded": "2026-07-05",
+        "attribute": "annual_income",
+        "value": 300000,
+        "valid_from": "2026-07-01"
+      },
+      {
+        "recorded": "2026-08-05",
+        "attribute": "monthly_debt_payments",
+        "value": 8100,
+        "valid_from": "2026-07-20"
+      },
+      {
+        "recorded": "2026-08-05",
+        "attribute": "total_debt",
+        "value": 840000,
+        "valid_from": "2026-07-20"
+      },
+      {
+        "recorded": "2026-08-05",
+        "attribute": "liquid_assets",
+        "value": 690000,
+        "valid_from": "2026-08-01"
+      },
+      {
+        "recorded": "2026-09-05",
+        "attribute": "credit_score",
+        "value": 785,
+        "valid_from": "2026-09-01"
+      },
+      {
+        "recorded": "2026-10-05",
+        "attribute": "risk_tolerance",
+        "value": "low",
+        "valid_from": "2026-10-05"
+      }
+    ],
+    "events": [
+      {
+        "month": "2025-03",
+        "text": "Reviewed kids' RESP contributions."
+      },
+      {
+        "month": "2025-11",
+        "text": "Looked at three cottage listings near Huntsville."
+      },
+      {
+        "month": "2026-03",
+        "text": "Mentioned she is unhappy at the firm and considering going out on her own."
+      },
+      {
+        "month": "2026-07",
+        "text": "Left the partnership to open her own practice; first-year income will be lower."
+      },
+      {
+        "month": "2026-08",
+        "text": "Bought a car with an $80,000 loan for client visits."
+      },
+      {
+        "month": "2026-10",
+        "text": "Wants to de-risk the portfolio while the practice gets established."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "date": "2024-12-05",
+      "title": "Onboarding meeting",
+      "text": "Met with Elena Marchetti on December 5, 2024, for her onboarding at Maple Harbour Bank. Elena, who has a pleasant passion for baking sourdough on weekends, has been a partner at Hale Marchetti LLP since January 1, 2019, currently earning an annual income of $420,000. Her net worth sits at $3,100,000 with $650,000 in liquid assets, while managing $780,000 in total debt alongside monthly debt payments of $6,500. Her credit score is a solid 790. We established her risk tolerance as moderate, with strict investment preferences for ESG-screened portfolios excluding tobacco and weapons. Her primary goal is to purchase a cottage in Muskoka by 2027. We aligned her strategy and agreed to touch base next month."
+    },
+    {
+      "date": "2025-01-05",
+      "title": "Monthly check-in Jan 2025",
+      "text": "Met with Elena Marchetti for our January monthly check-in on January 5, 2025. Elena, a 46-year-old corporate lawyer and partner at Hale Marchetti LLP since 2019, is balancing her demanding Toronto practice while raising her two kids. She mentioned she recently took up pottery on weekends to unwind, which has been great for her stress levels. We reviewed her ongoing portfolio performance, keeping our focus firmly on her core goal of purchasing a Muskoka cottage by 2027. We also reaffirmed her strong preference for ESG investing, ensuring her current asset allocation remains completely aligned with those values. Everything is tracking smoothly against her long-term plan, and no adjustments were required at this time."
+    },
+    {
+      "date": "2025-02-05",
+      "title": "Monthly check-in Feb 2025",
+      "text": "Met with Elena Marchetti on February 5, 2025, for our monthly check-in. The 46-year-old corporate lawyer and Hale Marchetti LLP partner remains focused on purchasing a Muskoka cottage by 2027. We reviewed her portfolio's continued alignment with her strong ESG investing values, and she mentioned her rescue dog recently learned a new trick. Her account performance remains steady, and no portfolio adjustments are required at this time. We will touch base again next month to keep tracking her cottage savings milestone."
+    },
+    {
+      "date": "2025-03-05",
+      "title": "Monthly check-in Mar 2025",
+      "text": "Met with Elena Marchetti for our routine monthly check-in on March 5, 2025. We discussed her ongoing partnership at Hale Marchetti LLP and kept our focus entirely on her current financial strategy as a 46-year-old corporate lawyer in Toronto. Elena brought her usual iced matcha latte to the desk, and we spent a good part of the session catching up on her kids\u2019 hockey schedules. Together, we reviewed her kids' RESP contributions to ensure we are staying on track with her long-term savings goals. She remains fully committed to her ESG investing principles and is still aiming to purchase her family cottage in Muskoka by 2027. Everything looks solid, and no adjustments to her portfolio are needed right now."
+    },
+    {
+      "date": "2025-04-05",
+      "title": "Monthly check-in Apr 2025",
+      "text": "Met with Elena Marchetti on April 5, 2025, for our routine monthly check-in. The 46-year-old corporate lawyer and Hale Marchetti LLP partner was in good spirits, mentioning her twins just finished their spring break theatre camp. We reviewed her ongoing portfolio performance, keeping her strict focus on ESG investing front and center. She confirmed her firm timeline to purchase a family cottage in Muskoka by 2027 remains unchanged, so we agreed to maintain her current asset allocation strategy to support that down payment without altering her risk profile. No portfolio adjustments or major life events required attention this month. I always enjoy our chats, especially when she brings in those amazing lemon tarts from the bakery down the street."
+    },
+    {
+      "date": "2025-05-05",
+      "title": "Monthly check-in May 2025",
+      "text": "Met with Elena Marchetti on May 5, 2025, for our routine monthly check-in. The 46-year-old Hale Marchetti LLP partner mentioned her two kids are wrapping up the school year nicely, and she brought in a fantastic batch of homemade lemon shortbread that made the morning fly by. We reviewed her ongoing portfolio performance within our ESG mandates and confirmed she remains firmly on track for her 2027 goal of purchasing a cottage in Muskoka. No new financial adjustments were necessary today, but we touched base on her busy litigation schedule at the firm and set our next regular catch-up for early June."
+    },
+    {
+      "date": "2025-06-05",
+      "title": "Monthly check-in Jun 2025",
+      "text": "Met with Elena Marchetti on June 5, 2025, for our monthly check-in. Elena mentioned she recently finished reading a fascinating biography on environmental law over the weekend, which always keeps her energized for her work at Hale Marchetti LLP. We reviewed her credit score, which has held firm at 792 since June 1, 2025. Her ongoing commitment to ESG investing remains a core focus as we continue planning her portfolio. We also briefly touched on her continued timeline to purchase a cottage in Muskoka by 2027, ensuring her liquidity needs align with that goal. Overall, her financial position is very strong, and no portfolio adjustments are required at this time."
+    },
+    {
+      "date": "2025-07-05",
+      "title": "Monthly check-in Jul 2025",
+      "text": "Met with Elena Marchetti on July 5, 2025, for our regular monthly check-in. The 46-year-old corporate lawyer and partner at Hale Marchetti LLP since 2019 was in good spirits, mentioning her twins just finished summer camp registration. We kept things brief since there were no new updates to her portfolio or plans. Elena reiterated her commitment to our ESG investing strategy and confirmed she is still fully on track to purchase her dream cottage in Muskoka by 2027. She even brought in a fresh batch of homemade lemon shortbread, which was a lovely touch. We scheduled our next standard review for early August."
+    },
+    {
+      "date": "2025-08-05",
+      "title": "Monthly check-in Aug 2025",
+      "text": "Met with Elena Marchetti on August 5, 2025, for our monthly check-in. She has been exceptionally busy at Hale Marchetti LLP with late-summer corporate filings, yet still managed to bring her famous homemade biscotti to the branch. We reviewed her ongoing portfolio performance, confirming that her current asset allocation remains fully aligned with her strict ESG investing mandates. We also briefly revisited her timeline to purchase a family cottage in Muskoka by 2027, noting that her current savings trajectory is tracking well against that goal. No adjustments or portfolio rebalancing were required today. I suggested she take a relaxing weekend soon, and we scheduled our next routine catch-up for early September to monitor any further market developments."
+    },
+    {
+      "date": "2025-09-05",
+      "title": "Monthly check-in Sep 2025",
+      "text": "Met with Elena Marchetti on September 5, 2025, for our monthly check-in. The 46-year-old corporate lawyer and Hale Marchetti LLP partner remains fully focused on securing her family\u2019s Muskoka cottage by 2027. We reviewed her current standing; as of September 1, 2025, her net worth sits firmly at $3,400,000, with liquid assets at $720,000. Elena mentioned her eldest just started high school, which led to a brief laugh about how quickly the kids are growing up. We reaffirmed our commitment to aligning her portfolio strictly with ESG investing principles moving forward. No new life events or transactions to report this month. Everything is tracking smoothly toward her 2027 property goal."
+    },
+    {
+      "date": "2025-10-05",
+      "title": "Monthly check-in Oct 2025",
+      "text": "Met with Elena Marchetti on October 5, 2025, for our monthly check-in. The Toronto corporate lawyer and partner at Hale Marchetti LLP brought along a fresh batch of espresso beans she picked up in the market, which made for a great start. We reviewed her routine account status with no major adjustments needed today. Elena remains firmly focused on keeping her portfolio aligned with ESG investing principles as she continues working toward her goal of purchasing a Muskoka cottage by 2027. With her two kids busy with school sports, she appreciated keeping our Maple Harbour Bank review concise and efficient. We confirmed our next regular catch-up for November to monitor her progress."
+    },
+    {
+      "date": "2025-11-05",
+      "title": "Monthly check-in Nov 2025",
+      "text": "I met with Elena Marchetti on November 5, 2025, for our routine monthly check-in. The forty-six-year-old corporate lawyer and Hale Marchetti LLP partner was in high spirits despite her demanding Toronto schedule. She mentioned she recently looked at three cottage listings near Huntsville, keeping her on track for her 2027 Muskoka purchase goal. We reviewed her ESG-focused portfolio, which continues to align well with her personal values and long-term targets for her two kids. I also congratulated her on finally adopting that Golden Retriever puppy she had been talking about all autumn. Everything is running smoothly, and we agreed to touch base next month to monitor her cash flow as year-end bonuses approach."
+    },
+    {
+      "date": "2025-12-05",
+      "title": "Monthly check-in Dec 2025",
+      "text": "Met with Elena Marchetti on December 5, 2025, for our monthly review. The 46-year-old Toronto corporate lawyer and Hale Marchetti LLP partner confirmed her annual income has held steady at $420,000, a level maintained since January 1, 2025. Elena brought in some wonderful shortbread her kids baked, which always brightens the afternoon. We briefly touched on her ongoing ESG portfolio preferences and reaffirmed our target timeline to purchase a Muskoka cottage by 2027. Everything is tracking nicely against her long-term wealth plan, and we scheduled our next Maple Harbour Bank check-in for early January."
+    },
+    {
+      "date": "2026-01-05",
+      "title": "Monthly check-in Jan 2026",
+      "text": "Met with Elena Marchetti for our January 2026 check-in at Maple Harbour Bank. As a 46-year-old corporate lawyer and partner at Hale Marchetti LLP since 2019, Elena remains focused on balancing her demanding career with family life for her two kids. We reviewed her ongoing portfolio performance, ensuring our strategy continues to align with her strong commitment to ESG investing. She also reiterated her firm goal of purchasing a cottage in Muskoka by 2027, so we confirmed her current savings trajectory supports that timeline. She mentioned her youngest just started ice hockey, which brought a nice personal touch to the session. We scheduled our next monthly review for early February to keep everything on track."
+    },
+    {
+      "date": "2026-02-05",
+      "title": "Monthly check-in Feb 2026",
+      "text": "Met with Elena Marchetti on February 5, 2026, for our routine monthly check-in. The forty-six-year-old Toronto corporate lawyer and Hale Marchetti LLP partner was in great spirits, juggling her demanding schedule and two kids while still eyeing a Muskoka cottage by 2027. We reviewed her ongoing commitment to ESG investing, ensuring her current portfolio alignment remains robust. Since it was a standard review, no major portfolio adjustments were required today. Elena also mentioned she recently took up pottery on weekends to de-stress, which seemed to be doing wonders for her work-life balance. We scheduled our next conversation for early March to keep her real estate timeline on track."
+    },
+    {
+      "date": "2026-03-05",
+      "title": "Monthly check-in Mar 2026",
+      "text": "On March 5, 2026, I met with Elena Marchetti for our regular monthly check-in. Elena, a forty-six-year-old partner at Hale Marchetti LLP since 2019, shared that she is currently feeling quite unhappy at the firm and is seriously considering going out on her own. We discussed how this potential career pivot might impact her timeline for purchasing a cottage in Muskoka by 2027, as well as her ongoing commitment to ESG investing for her two kids' future. Elena brought along a delicious batch of homemade lemon shortbread that she baked over the weekend, which was a lovely treat. We agreed to keep our current strategy steady for now and monitor her professional transition closely during our next conversation."
+    },
+    {
+      "date": "2026-04-05",
+      "title": "Monthly check-in Apr 2026",
+      "text": "Met with Elena Marchetti on April 5, 2026, for our monthly check-in. Elena, a forty-six-year-old corporate lawyer and partner at Hale Marchetti LLP since 2019, is keeping her focus firmly on the family's goal to purchase a Muskoka cottage by 2027. She mentioned her youngest just started soccer, which brought a nice bit of energy to our morning chat. We reviewed her existing portfolio performance, confirming her strong preference for ESG investing remains fully integrated across all her holdings. No portfolio adjustments or major life events were noted today. We simply touched base to ensure her savings trajectory remains aligned with next year's property timeline, and everything looks entirely on track."
+    },
+    {
+      "date": "2026-05-05",
+      "title": "Monthly check-in May 2026",
+      "text": "Met with Elena Marchetti for our May 2026 check-in on May 5th at our downtown branch. The 46-year-old Hale Marchetti LLP partner brought in her favorite espresso blend again, which was a nice touch. We reviewed her ongoing portfolio performance and confirmed her allocation remains firmly aligned with her core ESG investing values. We also briefly revisited her timeline for purchasing a cottage in Muskoka by 2027, ensuring her liquid assets are positioned accordingly. With her busy Toronto schedule managing both work and her two kids, she appreciated keeping this monthly session focused and efficient. No new financial adjustments were necessary at this stage."
+    },
+    {
+      "date": "2026-06-05",
+      "title": "Monthly check-in Jun 2026",
+      "text": "Met with Elena Marchetti on June 5, 2026, for our monthly check-in. The forty-six-year-old corporate lawyer and Hale Marchetti LLP partner was in great spirits despite her usual heavy caseload. She brought along a delicious batch of homemade lemon shortbread that we enjoyed with our coffee. We reviewed her portfolio performance and confirmed she remains firmly on track for her goal of purchasing a Muskoka cottage by 2027. Her existing allocations continue to align well with her personal values, maintaining a strong focus on ESG investing. No adjustments or portfolio rebalancing were necessary at this time. We scheduled our next routine catch-up for early July."
+    },
+    {
+      "date": "2026-07-05",
+      "title": "Monthly check-in Jul 2026",
+      "text": "Met with Elena Marchetti on July 5, 2026, for our monthly check-in. Elena recently left her partnership at Hale Marchetti LLP to open her own practice, Marchetti Law Professional Corporation, officially becoming self-employed as of July 1, 2026. She mentioned her first-year income will be lower during this transition, with projected annual income set at $300,000. Despite the shift, she remains fully committed to her goal of purchasing a Muskoka cottage by 2027 and maintaining her strong ESG investing preferences. We also chatted briefly about her two kids heading to summer camp next week. I assured her that Maple Harbour Bank will fully support her cash flow adjustments as her new practice gets off the ground."
+    },
+    {
+      "date": "2026-08-05",
+      "title": "Monthly check-in Aug 2026",
+      "text": "I met with Elena Marchetti on August 5, 2026, for our monthly review, noting she recently bought a car with an $80,000 loan for client visits. We discussed her ongoing partnership at Hale Marchetti LLP and her goal of purchasing a Muskoka cottage by 2027, keeping her preference for ESG investing front and center. I reviewed her current financial standing, confirming her liquid assets sit at $690,000 as of August 1, 2026. Following her recent adjustments on July 20, 2026, her total debt stands at $840,000, with monthly debt payments of $8,100. We chatted briefly about her teenagers' upcoming school year and the terrible Toronto traffic before wrapping up our session."
+    },
+    {
+      "date": "2026-09-05",
+      "title": "Monthly check-in Sep 2026",
+      "text": "I met with Elena Marchetti on September 5, 2026, for our monthly check-in. She mentioned she has been training for the Toronto Waterfront Marathon this fall, which is impressive given her busy schedule as a partner at Hale Marchetti LLP. We reviewed her financial profile and confirmed her credit score remains strong at 785, true since September 1, 2026. We also touched base on her ongoing plan to purchase a family cottage in Muskoka by 2027, ensuring her current ESG-focused portfolio remains aligned with that timeline. Everything is tracking well, so we did not need to make any adjustments today. I will follow up with her next month to review third-quarter performance."
+    },
+    {
+      "date": "2026-10-05",
+      "title": "Monthly check-in Oct 2026",
+      "text": "On October 5, 2026, I met with Elena Marchetti for our monthly check-in. The partner at Hale Marchetti LLP is feeling the usual Toronto autumn chill, though she arrived wearing a bright crimson scarf she bought in Italy. Elena wants to de-risk her portfolio while her practice gets established, shifting her risk tolerance to low as of today. We also discussed keeping her core ESG investing preferences intact while securing funds for her goal of buying a cottage in Muskoka by 2027. Elena mentioned her kids started soccer finals this week, so we kept our review efficient. I will rebalance the accounts by Friday to reflect her updated comfort level and send over the revised asset mix for her review."
+    },
+    {
+      "date": "2026-11-05",
+      "title": "Monthly check-in Nov 2026",
+      "text": "Had a pleasant monthly check-in with Elena Marchetti on November 5, 2026. Elena, a forty-six-year-old partner at Hale Marchetti LLP since 2019, stopped by between court filings in Toronto. We reviewed her portfolio to ensure it remains aligned with her strong ESG investing preferences and her ongoing goal to purchase a Muskoka cottage by 2027. She mentioned her two kids are deep into travel soccer this autumn, which has kept her weekends wonderfully chaotic. Since this was a routine check-in, we introduced no new financial changes, keeping her current asset allocation steady. I always enjoy our chats\u2014she even brought in a box of butter tarts from her local bakery. We scheduled our next review for early December."
+    }
+  ]
+}

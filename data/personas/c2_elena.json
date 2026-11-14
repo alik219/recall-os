@@ -1,0 +1,43 @@
+{
+  "id": "c2",
+  "name": "Elena Marchetti",
+  "segment": "retail_hnw",
+  "advisor_id": "sam",
+  "headline": "Lawyer, high net worth, planning a cottage purchase",
+  "background": "46-year-old corporate lawyer in Toronto, partner at the fictional firm Hale Marchetti LLP since 2019. Two kids. Wants a cottage in Muskoka by 2027. Values ESG investing.",
+  "start": "2024-12-05",
+  "meetings": 24,
+  "facts": [
+    {"recorded": "2024-12-05", "attribute": "employment_status", "value": "partner", "valid_from": "2019-01-01"},
+    {"recorded": "2024-12-05", "attribute": "employer", "value": "Hale Marchetti LLP", "valid_from": "2019-01-01"},
+    {"recorded": "2024-12-05", "attribute": "annual_income", "value": 420000, "valid_from": "2024-01-01"},
+    {"recorded": "2024-12-05", "attribute": "monthly_debt_payments", "value": 6500, "valid_from": "2021-06-01"},
+    {"recorded": "2024-12-05", "attribute": "total_debt", "value": 780000, "valid_from": "2024-11-01"},
+    {"recorded": "2024-12-05", "attribute": "credit_score", "value": 790, "valid_from": "2024-11-01"},
+    {"recorded": "2024-12-05", "attribute": "liquid_assets", "value": 650000, "valid_from": "2024-11-01"},
+    {"recorded": "2024-12-05", "attribute": "net_worth", "value": 3100000, "valid_from": "2024-11-01"},
+    {"recorded": "2024-12-05", "attribute": "risk_tolerance", "value": "moderate", "valid_from": "2024-12-05"},
+    {"recorded": "2024-12-05", "attribute": "investment_preferences", "value": "ESG screened, no tobacco or weapons", "valid_from": "2024-12-05"},
+    {"recorded": "2024-12-05", "attribute": "goal", "value": "buy a cottage in Muskoka by 2027", "valid_from": "2024-12-05"},
+    {"recorded": "2025-06-05", "attribute": "credit_score", "value": 792, "valid_from": "2025-06-01"},
+    {"recorded": "2025-09-05", "attribute": "liquid_assets", "value": 720000, "valid_from": "2025-09-01"},
+    {"recorded": "2025-09-05", "attribute": "net_worth", "value": 3400000, "valid_from": "2025-09-01"},
+    {"recorded": "2025-12-05", "attribute": "annual_income", "value": 420000, "valid_from": "2025-01-01"},
+    {"recorded": "2026-07-05", "attribute": "employment_status", "value": "self_employed", "valid_from": "2026-07-01"},
+    {"recorded": "2026-07-05", "attribute": "employer", "value": "Marchetti Law Professional Corporation (own practice)", "valid_from": "2026-07-01"},
+    {"recorded": "2026-07-05", "attribute": "annual_income", "value": 300000, "valid_from": "2026-07-01"},
+    {"recorded": "2026-08-05", "attribute": "monthly_debt_payments", "value": 8100, "valid_from": "2026-07-20"},
+    {"recorded": "2026-08-05", "attribute": "total_debt", "value": 840000, "valid_from": "2026-07-20"},
+    {"recorded": "2026-08-05", "attribute": "liquid_assets", "value": 690000, "valid_from": "2026-08-01"},
+    {"recorded": "2026-09-05", "attribute": "credit_score", "value": 785, "valid_from": "2026-09-01"},
+    {"recorded": "2026-10-05", "attribute": "risk_tolerance", "value": "low", "valid_from": "2026-10-05"}
+  ],
+  "events": [
+    {"month": "2025-03", "text": "Reviewed kids' RESP contributions."},
+    {"month": "2025-11", "text": "Looked at three cottage listings near Huntsville."},
+    {"month": "2026-03", "text": "Mentioned she is unhappy at the firm and considering going out on her own."},
+    {"month": "2026-07", "text": "Left the partnership to open her own practice; first-year income will be lower."},
+    {"month": "2026-08", "text": "Bought a car with an $80,000 loan for client visits."},
+    {"month": "2026-10", "text": "Wants to de-risk the portfolio while the practice gets established."}
+  ]
+}

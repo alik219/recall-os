@@ -1,0 +1,38 @@
+{
+  "id": "c3",
+  "name": "Kofi Mensah",
+  "segment": "business",
+  "advisor_id": "lee",
+  "headline": "Owner, Mensah Robotics Inc. (warehouse automation)",
+  "background": "39-year-old founder of Mensah Robotics Inc., a fictional Mississauga company building warehouse automation robots. Founded March 2021. Ambitious, wants to expand to a second warehouse.",
+  "start": "2024-12-05",
+  "meetings": 24,
+  "facts": [
+    {"recorded": "2024-12-05", "attribute": "employment_status", "value": "business_owner", "valid_from": "2021-03-01"},
+    {"recorded": "2024-12-05", "attribute": "employer", "value": "Mensah Robotics Inc. (founder and CEO)", "valid_from": "2021-03-01"},
+    {"recorded": "2024-12-05", "attribute": "business_founded", "value": "2021-03-01", "valid_from": "2021-03-01"},
+    {"recorded": "2024-12-05", "attribute": "business_annual_revenue", "value": 1200000, "valid_from": "2024-01-01"},
+    {"recorded": "2024-12-05", "attribute": "annual_income", "value": 180000, "valid_from": "2024-01-01"},
+    {"recorded": "2024-12-05", "attribute": "monthly_debt_payments", "value": 3200, "valid_from": "2023-01-01"},
+    {"recorded": "2024-12-05", "attribute": "credit_score", "value": 735, "valid_from": "2024-11-01"},
+    {"recorded": "2024-12-05", "attribute": "liquid_assets", "value": 210000, "valid_from": "2024-11-01"},
+    {"recorded": "2024-12-05", "attribute": "net_worth", "value": 1400000, "valid_from": "2024-11-01"},
+    {"recorded": "2024-12-05", "attribute": "risk_tolerance", "value": "high", "valid_from": "2024-12-05"},
+    {"recorded": "2024-12-05", "attribute": "investment_preferences", "value": "reinvest profits in the business first", "valid_from": "2024-12-05"},
+    {"recorded": "2024-12-05", "attribute": "goal", "value": "open a second warehouse in 2026", "valid_from": "2024-12-05"},
+    {"recorded": "2025-10-05", "attribute": "business_annual_revenue", "value": 2400000, "valid_from": "2025-01-01"},
+    {"recorded": "2026-03-05", "attribute": "credit_score", "value": 742, "valid_from": "2026-03-01"},
+    {"recorded": "2026-06-05", "attribute": "business_annual_revenue", "value": 1100000, "valid_from": "2026-05-20"},
+    {"recorded": "2026-06-05", "attribute": "monthly_debt_payments", "value": 5400, "valid_from": "2026-05-15"},
+    {"recorded": "2026-09-05", "attribute": "credit_score", "value": 738, "valid_from": "2026-09-01"},
+    {"recorded": "2026-09-05", "attribute": "liquid_assets", "value": 150000, "valid_from": "2026-09-01"},
+    {"recorded": "2026-09-05", "attribute": "goal", "value": "replace the lost customer before expanding", "valid_from": "2026-09-05"}
+  ],
+  "events": [
+    {"month": "2025-04", "text": "Signed a large logistics customer, Harbourline Freight (fictional), for 3 years."},
+    {"month": "2025-10", "text": "Record year; talking about a second warehouse."},
+    {"month": "2026-05", "text": "Equipment loan for a new robot line."},
+    {"month": "2026-06", "text": "Lost Harbourline Freight, his largest customer, to a competitor; revenue roughly halved."},
+    {"month": "2026-09", "text": "Pitching two new customers; expansion on hold."}
+  ]
+}

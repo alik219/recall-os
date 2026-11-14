@@ -1,0 +1,43 @@
+{
+  "id": "c1",
+  "name": "Noah Tremblay",
+  "segment": "retail",
+  "advisor_id": "sam",
+  "headline": "University student, graduating 2026",
+  "background": "22-year-old business student at Lakeshore University in Toronto. Works part-time at a campus cafe. Careful with money, wants to build credit. Graduates in spring 2026 and starts job hunting.",
+  "start": "2024-12-05",
+  "meetings": 24,
+  "facts": [
+    {"recorded": "2024-12-05", "attribute": "employment_status", "value": "student", "valid_from": "2022-09-01"},
+    {"recorded": "2024-12-05", "attribute": "employer", "value": "Lakeshore University (student), part-time at campus cafe", "valid_from": "2022-09-01"},
+    {"recorded": "2024-12-05", "attribute": "annual_income", "value": 14000, "valid_from": "2024-01-01"},
+    {"recorded": "2024-12-05", "attribute": "monthly_debt_payments", "value": 0, "valid_from": "2022-09-01"},
+    {"recorded": "2024-12-05", "attribute": "total_debt", "value": 18000, "valid_from": "2024-09-01"},
+    {"recorded": "2024-12-05", "attribute": "credit_score", "value": 690, "valid_from": "2024-11-01"},
+    {"recorded": "2024-12-05", "attribute": "liquid_assets", "value": 4000, "valid_from": "2024-11-01"},
+    {"recorded": "2024-12-05", "attribute": "net_worth", "value": -14000, "valid_from": "2024-11-01"},
+    {"recorded": "2024-12-05", "attribute": "risk_tolerance", "value": "high", "valid_from": "2024-12-05"},
+    {"recorded": "2024-12-05", "attribute": "investment_preferences", "value": "low-fee index funds only", "valid_from": "2024-12-05"},
+    {"recorded": "2024-12-05", "attribute": "goal", "value": "build credit and cover final-year tuition", "valid_from": "2024-12-05"},
+    {"recorded": "2025-06-05", "attribute": "credit_score", "value": 705, "valid_from": "2025-06-01"},
+    {"recorded": "2025-06-05", "attribute": "total_debt", "value": 22000, "valid_from": "2025-05-01"},
+    {"recorded": "2025-12-05", "attribute": "annual_income", "value": 16000, "valid_from": "2025-01-01"},
+    {"recorded": "2025-12-05", "attribute": "credit_score", "value": 712, "valid_from": "2025-12-01"},
+    {"recorded": "2026-05-05", "attribute": "employment_status", "value": "unemployed", "valid_from": "2026-04-30"},
+    {"recorded": "2026-05-05", "attribute": "employer", "value": "none (graduated, job hunting)", "valid_from": "2026-04-30"},
+    {"recorded": "2026-06-05", "attribute": "monthly_debt_payments", "value": 250, "valid_from": "2026-06-01"},
+    {"recorded": "2026-09-05", "attribute": "employment_status", "value": "employed", "valid_from": "2026-08-25"},
+    {"recorded": "2026-09-05", "attribute": "employer", "value": "Northlake Analytics (junior data analyst)", "valid_from": "2026-08-25"},
+    {"recorded": "2026-09-05", "attribute": "annual_income", "value": 68000, "valid_from": "2026-08-25"},
+    {"recorded": "2026-09-05", "attribute": "goal", "value": "open a line of credit as an emergency buffer and move out", "valid_from": "2026-09-05"},
+    {"recorded": "2026-10-05", "attribute": "credit_score", "value": 724, "valid_from": "2026-10-01"},
+    {"recorded": "2026-10-05", "attribute": "liquid_assets", "value": 6500, "valid_from": "2026-10-01"}
+  ],
+  "events": [
+    {"month": "2025-02", "text": "Asked about a student credit card; decided to wait."},
+    {"month": "2025-09", "text": "Started final year; worried about tuition increase."},
+    {"month": "2026-03", "text": "Applying to analyst roles; nervous about the job market."},
+    {"month": "2026-07", "text": "Two final-round interviews; living with parents to save."},
+    {"month": "2026-11", "text": "Settling into the new job; wants to talk about a line of credit next meeting."}
+  ]
+}

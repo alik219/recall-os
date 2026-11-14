@@ -1,0 +1,53 @@
+{
+  "_comment": "Illustrative policy values for three FICTIONAL lenders. Not real bank policy, not financial advice.",
+  "rules": [
+    {"rule_id": "MHB-MTG", "version": 3, "lender": "Maple Harbour Bank", "product": "mortgage", "checks": [
+      {"id": "MHB-MTG-01", "when": {"op": ">=", "left": {"var": "credit_score"}, "right": 680}, "on_fail": "decline", "reason": "Credit score below 680"},
+      {"id": "MHB-MTG-02", "when": {"op": "<=", "left": {"var": "dti"}, "right": 0.40}, "on_fail": "decline", "reason": "Debt payments above 40% of income"},
+      {"id": "MHB-MTG-03", "when": {"op": "in", "left": {"var": "employment_status"}, "right": ["employed", "partner", "self_employed", "business_owner"]}, "on_fail": "decline", "reason": "No qualifying employment income"},
+      {"id": "MHB-MTG-04", "when": {"any": [{"op": "not_in", "left": {"var": "employment_status"}, "right": ["self_employed", "business_owner"]}, {"op": ">=", "left": {"var": "employment_years"}, "right": 2}]}, "on_fail": "conditional", "reason": "Self-employed under 2 years: needs 2 years of filed returns"},
+      {"id": "MHB-MTG-05", "when": {"op": ">=", "left": {"var": "liquid_assets"}, "right": 100000}, "on_fail": "conditional", "reason": "Down payment and reserves below $100k"}
+    ]},
+    {"rule_id": "CLT-MTG", "version": 2, "lender": "Cedarline Trust", "product": "mortgage", "checks": [
+      {"id": "CLT-MTG-01", "when": {"op": ">=", "left": {"var": "credit_score"}, "right": 650}, "on_fail": "decline", "reason": "Credit score below 650"},
+      {"id": "CLT-MTG-02", "when": {"op": "<=", "left": {"var": "dti"}, "right": 0.44}, "on_fail": "decline", "reason": "Debt payments above 44% of income"},
+      {"id": "CLT-MTG-03", "when": {"op": "in", "left": {"var": "employment_status"}, "right": ["employed", "partner", "self_employed", "business_owner"]}, "on_fail": "decline", "reason": "No qualifying employment income"},
+      {"id": "CLT-MTG-04", "when": {"any": [{"op": "not_in", "left": {"var": "employment_status"}, "right": ["self_employed", "business_owner"]}, {"op": ">=", "left": {"var": "employment_years"}, "right": 1}]}, "on_fail": "conditional", "reason": "Self-employed under 1 year: stated-income program only"}
+    ]},
+    {"rule_id": "GRC-MTG", "version": 1, "lender": "Granite Ridge Credit Union", "product": "mortgage", "checks": [
+      {"id": "GRC-MTG-01", "when": {"op": ">=", "left": {"var": "credit_score"}, "right": 620}, "on_fail": "decline", "reason": "Credit score below 620"},
+      {"id": "GRC-MTG-02", "when": {"op": "<=", "left": {"var": "dti"}, "right": 0.45}, "on_fail": "conditional", "reason": "Debt payments above 45%: needs a co-signer"},
+      {"id": "GRC-MTG-03", "when": {"op": "!=", "left": {"var": "employment_status"}, "right": "student"}, "on_fail": "decline", "reason": "Students not eligible"}
+    ]},
+
+    {"rule_id": "MHB-PLC", "version": 2, "lender": "Maple Harbour Bank", "product": "plc", "checks": [
+      {"id": "MHB-PLC-01", "when": {"op": ">=", "left": {"var": "credit_score"}, "right": 700}, "on_fail": "decline", "reason": "Credit score below 700"},
+      {"id": "MHB-PLC-02", "when": {"op": ">=", "left": {"var": "annual_income"}, "right": 50000}, "on_fail": "decline", "reason": "Income below $50k"},
+      {"id": "MHB-PLC-03", "when": {"op": "<=", "left": {"var": "dti"}, "right": 0.40}, "on_fail": "conditional", "reason": "Debt payments above 40%: lower limit"}
+    ]},
+    {"rule_id": "CLT-PLC", "version": 1, "lender": "Cedarline Trust", "product": "plc", "checks": [
+      {"id": "CLT-PLC-01", "when": {"op": ">=", "left": {"var": "credit_score"}, "right": 660}, "on_fail": "decline", "reason": "Credit score below 660"},
+      {"id": "CLT-PLC-02", "when": {"op": ">=", "left": {"var": "annual_income"}, "right": 35000}, "on_fail": "decline", "reason": "Income below $35k"},
+      {"id": "CLT-PLC-03", "when": {"op": "in", "left": {"var": "employment_status"}, "right": ["employed", "partner", "self_employed", "business_owner"]}, "on_fail": "conditional", "reason": "No employment income: needs a guarantor"}
+    ]},
+    {"rule_id": "GRC-PLC", "version": 1, "lender": "Granite Ridge Credit Union", "product": "plc", "checks": [
+      {"id": "GRC-PLC-01", "when": {"op": ">=", "left": {"var": "credit_score"}, "right": 640}, "on_fail": "decline", "reason": "Credit score below 640"},
+      {"id": "GRC-PLC-02", "when": {"op": ">=", "left": {"var": "annual_income"}, "right": 20000}, "on_fail": "conditional", "reason": "Income below $20k: student line with $5k cap"}
+    ]},
+
+    {"rule_id": "MHB-BIZ", "version": 1, "lender": "Maple Harbour Bank", "product": "business_card", "checks": [
+      {"id": "MHB-BIZ-01", "when": {"op": ">=", "left": {"var": "business_years"}, "right": 2}, "on_fail": "decline", "reason": "Business under 2 years old"},
+      {"id": "MHB-BIZ-02", "when": {"op": ">=", "left": {"var": "business_annual_revenue"}, "right": 1500000}, "on_fail": "conditional", "reason": "Revenue below $1.5M: limit capped at $25k"},
+      {"id": "MHB-BIZ-03", "when": {"op": ">=", "left": {"var": "credit_score"}, "right": 700}, "on_fail": "decline", "reason": "Owner credit score below 700"}
+    ]},
+    {"rule_id": "CLT-BIZ", "version": 1, "lender": "Cedarline Trust", "product": "business_card", "checks": [
+      {"id": "CLT-BIZ-01", "when": {"op": ">=", "left": {"var": "business_years"}, "right": 1}, "on_fail": "decline", "reason": "Business under 1 year old"},
+      {"id": "CLT-BIZ-02", "when": {"op": ">=", "left": {"var": "business_annual_revenue"}, "right": 500000}, "on_fail": "decline", "reason": "Revenue below $500k"},
+      {"id": "CLT-BIZ-03", "when": {"op": ">=", "left": {"var": "credit_score"}, "right": 660}, "on_fail": "conditional", "reason": "Owner credit score below 660: personal guarantee"}
+    ]},
+    {"rule_id": "GRC-BIZ", "version": 1, "lender": "Granite Ridge Credit Union", "product": "business_card", "checks": [
+      {"id": "GRC-BIZ-01", "when": {"op": "in", "left": {"var": "employment_status"}, "right": ["business_owner", "self_employed"]}, "on_fail": "decline", "reason": "No business ownership on file"},
+      {"id": "GRC-BIZ-02", "when": {"op": ">=", "left": {"var": "business_annual_revenue"}, "right": 250000}, "on_fail": "conditional", "reason": "Revenue below $250k: secured card only"}
+    ]}
+  ]
+}
