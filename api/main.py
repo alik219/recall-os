@@ -111,6 +111,42 @@ async def explain(cid: str, product: str, lender: str, today: str | None = None,
     return await s.lend("explain_decision", client_id=cid, product=product, lender=lender, today=today)
 
 
+NARRATE_SYSTEM = """You explain a lending pre-qualification decision to a financial advisor at a fictional bank.
+You get a counterfactual replay (no memory / stale memory / governed memory) and ablation results that show which
+remembered fact flipped the decision. Return JSON: {"headline": "one sentence", "explanation": "2-3 plain-English
+sentences: what changed, when, and why the rule cares", "next_step": "one concrete thing the advisor should do or
+ask next"}. Use only the data given. Pre-qualification only, never financial advice."""
+
+
+@app.get("/api/clients/{cid}/explain/narrative")
+async def explain_narrative(cid: str, product: str, lender: str, today: str | None = None, s: Session = Depends(session)):
+    e = await s.lend("explain_decision", client_id=cid, product=product, lender=lender, today=today)
+    st = {k: v["decision"] for k, v in e["states"].items()}
+    causal = e["causal_facts"]
+    fallback = {
+        "headline": f"{lender} {product.replace('_', ' ')}: {st['corrected']['outcome']} with governed memory "
+                    f"(stale memory said {st['stale']['outcome']}).",
+        "explanation": " ".join(
+            f"{c['attribute'].replace('_', ' ')} changed from {c['reverted_to']['value']} to "
+            f"{(c['fact'] or {}).get('value', 'stale')}; rolling it back flips the decision to {c['outcome']}."
+            for c in causal) or "No single remembered fact flips this decision.",
+        "next_step": "; ".join(x["reason"] for x in st["corrected"]["failed"] + st["corrected"]["missing"]) or "No blockers.",
+        "source": "rules",
+    }
+    if not llm.available():
+        return fallback
+    ctx = json.dumps({"client_id": cid, "lender": lender, "product": product, "today": e["today"],
+                      "outcomes": {k: v["outcome"] for k, v in st.items()},
+                      "governed_failed_checks": [x["reason"] for x in st["corrected"]["failed"] + st["corrected"]["missing"]],
+                      "causal_facts": [{"attribute": c["attribute"], "old": c["reverted_to"]["value"],
+                                        "new": (c["fact"] or {}).get("value"), "since": (c["fact"] or {}).get("valid_from"),
+                                        "outcome_if_rolled_back": c["outcome"]} for c in causal]}, default=str)
+    try:
+        return {**llm.as_json(NARRATE_SYSTEM, ctx, temperature=0.2), "source": "ai"}
+    except Exception:
+        return fallback
+
+
 @app.get("/api/products")
 async def products(s: Session = Depends(session)):
     return await s.lend("list_products")
@@ -227,9 +263,22 @@ class Chat(BaseModel):
 
 
 AGENT_SYSTEM = """You are RECALL.OS, an advisor-prep agent at Maple Harbour Bank (fictional). You help {name}
-({role}). Today is {today}. Use the tools to answer; never guess client facts. Each tool call is access-checked
-and logged; if one is blocked, say so plainly and do not try to work around it. Lending results are
-pre-qualification from deterministic lender rules, not advice. Be concise.{focus}"""
+({role}). Today is {today}.
+
+Bank client directory (names and ids only, not memory): {directory}
+
+Rules:
+- Use the tools to answer; never guess client facts.
+- Always pass the client_id of the client the user is asking about, taken from the directory above. If the user
+  names a client, use THAT client's id, even if it is not the one in focus.
+- Never attribute one client's facts to another client. Every fact you state must come from a tool result for that
+  same client_id.
+- Each tool call is access-checked and logged. If a call is blocked, tell the user plainly that access was blocked
+  and logged, and do not try to work around it (no other tools, no other client's data).
+- Lending results are pre-qualification from deterministic lender rules, not advice.
+- Be concise. Plain text, no markdown headings.{focus}"""
+
+DIRECTORY = "c1 = Noah Tremblay; c2 = Elena Marchetti; c3 = Kofi Mensah"
 
 
 @app.post("/api/chat")
@@ -242,8 +291,8 @@ async def chat(body: Chat, s: Session = Depends(session)):
             where[t.name] = url
             tools.append({"type": "function", "function": {"name": t.name, "description": t.description or "",
                                                            "parameters": t.input_schema or {"type": "object", "properties": {}}}})
-    focus = f" The advisor is looking at client_id={body.client_id}." if body.client_id else ""
-    msgs = [{"role": "system", "content": AGENT_SYSTEM.format(name=s.user["name"], role=s.user["role"],
+    focus = f"\nThe advisor currently has client_id={body.client_id} open on screen." if body.client_id else ""
+    msgs = [{"role": "system", "content": AGENT_SYSTEM.format(name=s.user["name"], role=s.user["role"], directory=DIRECTORY,
                                                              today=body.today or config.DEMO_TODAY.isoformat(), focus=focus)},
             *body.history[-8:], {"role": "user", "content": body.message}]
     trace = []

@@ -43,6 +43,14 @@ Round 1 gives you about 3 minutes plus 1-2 minutes of Q&A. The finals give 3 min
 > governed memory, then remove or roll back each fact and re-run the rules. Rolling back this one fact flips the
 > decision. Without memory, we'd have pre-approved a mortgage she doesn't qualify for yet."
 
+- Click **Explain with AI** (green button). A dark card narrates the result in plain English, with a next step.
+> "The AI explains the decision, but it doesn't make it. It narrates a deterministic result."
+
+### Optional AI moment (+15 s if you have time): the copilot
+- Click **Ask RECALL AI** (bottom right), then the suggestion **"Show me Kofi Mensah's revenue."**
+- The copilot calls `get_facts` for Kofi, gets **blocked**, and says so. The red `✕ get_facts` chip shows the tool call.
+> "Even the AI agent can't get around the access check: it hits the same MCP gate, and the attempt is logged."
+
 ### 1:45-2:05 · Time travel (Memory timeline + Today slider)
 - Click **Memory timeline**: the superseded *partner* fact is struck through and linked to *self-employed*.
 > "Facts are bi-temporal: when something was true, and when we learned it. Corrections supersede; they never overwrite."
